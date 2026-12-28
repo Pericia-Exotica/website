@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Carolina Magro</title>
   <meta name="description" content="Carolina Magro, Médica Veterinária certificada em medicina e cirurgia de animais exóticos: aves, répteis, anfíbios, roedores, coelhos e outros pequenos mamíferos.">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Carolina Magro">
   <meta property="og:description" content="Carolina Magro, Médica Veterinária certificada em medicina e cirurgia de animais exóticos: aves, répteis, anfíbios, roedores, coelhos e outros pequenos mamíferos.">
   <meta property="og:locale" content="pt_PT">
@@ -36,15 +37,16 @@
 
   <main id="conteudo">
     <section class="slider hero" data-slider data-autoplay="8000" aria-label="Destaque">
-      <div class="slide is-active"><img src="./assets/img/hero-gecko.webp" width="1867" height="1071" alt="Carolina Magro com um geco nas mãos"></div>
-      <div class="slide"><img src="./assets/img/hero-ave.webp" width="1867" height="1071" alt="Carolina Magro com uma ave"></div>
+      <div class="slide is-active"><img src="./assets/img/hero-gecko.webp" width="1867" height="1071" alt="Carolina Magro com um geco nas mãos" fetchpriority="high"></div>
+      <div class="slide"><img src="./assets/img/hero-ave.webp" width="1867" height="1071" alt="Carolina Magro com uma ave" loading="lazy" fetchpriority="low"></div>
       <div class="hero-text">
         <h1>No Species Left Behind</h1>
-        <p class="hero-name">Carolina Magro</p>
+        <p class="hero-name" translate="no">Carolina Magro</p>
         <p><em>Médica Veterinária de Animais Exóticos</em></p>
       </div>
       <button class="prev" type="button" aria-label="Imagem anterior"><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#prev"></use></svg></button>
       <button class="next" type="button" aria-label="Imagem seguinte"><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#next"></use></svg></button>
+      <button class="pause" type="button" aria-label="Parar apresentação" hidden><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#pause"></use></svg></button>
     </section>
 
     <section class="wrap about">
@@ -80,7 +82,7 @@
       <ul class="clinics">
         <li class="clinic">
           <img src="./assets/img/vetoeiras.webp" width="400" height="400" alt="" loading="lazy">
-          <h3>VETOEIRAS</h3>
+          <h3 translate="no">VETOEIRAS</h3>
           <p>Hospital Veterinário</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@vetoeiras.pt">geral@vetoeiras.pt</a></li>
@@ -90,7 +92,7 @@
         </li>
         <li class="clinic">
           <img src="./assets/img/zooniverso.webp" width="400" height="400" alt="" loading="lazy">
-          <h3>ZOONIVERSO</h3>
+          <h3 translate="no">ZOONIVERSO</h3>
           <p>Clínica Veterinária</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#envelope"></use></svg><a href="mailto:zooniversoveterinario@gmail.com">zooniversoveterinario@gmail.com</a></li>
@@ -100,7 +102,7 @@
         </li>
         <li class="clinic">
           <img src="./assets/img/azevet.webp" width="400" height="400" alt="" loading="lazy">
-          <h3>AZEVET</h3>
+          <h3 translate="no">AZEVET</h3>
           <p>Clínica Veterinária</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@azevet.pt">geral@azevet.pt</a></li>
@@ -110,7 +112,7 @@
         </li>
         <li class="clinic">
           <img src="./assets/img/bluevet.webp" width="400" height="400" alt="" loading="lazy">
-          <h3>BLUEVET</h3>
+          <h3 translate="no">BLUEVET</h3>
           <p>Consultório Veterinário de Almada</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#envelope"></use></svg><a href="mailto:bluevet23@gmail.com">bluevet23@gmail.com</a></li>
@@ -133,7 +135,7 @@
         <li><a href="./formacao-investigacao/">Formação e Investigação</a></li>
       </ul>
     </nav>
-    <p class="footer-name">Drª Carolina Magro</p>
+    <p class="footer-name" translate="no">Drª Carolina Magro</p>
     <p>Médica Veterinária de Animais Exóticos<br><em>DVM MSc GPCert (Ex AP) | MOVM MRCVS MARAV MAEMV</em></p>
     <div class="social">
       <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="./assets/img/icons.svg#linkedin"></use></svg></a>
