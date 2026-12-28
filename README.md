@@ -9,7 +9,7 @@ In **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (ro
 ## Edit
 
 - **Text:** each page is its own `index.html` (`sobre-mim/`, `servicos/`, and so on). The menu and footer are repeated in all six pages. The clinics appear on the home page and in `onde-me-encontrar/`.
-- **Colours and font:** the variables at the top of `assets/css/site.css`.
+- **Colours and fonts:** the variables at the top of `assets/css/site.css`.
 - **Logo and photos:** `assets/img/`. Keep the file name to replace an image everywhere.
 - **Contact form:** GitHub Pages can't process forms, so the form is in `onde-me-encontrar/index.html` but hidden. The comment above it says how to turn it on with a form service.
 
@@ -21,4 +21,4 @@ Then open http://localhost:8000.
 
 ## Credits
 
-Roboto (`assets/fonts/LICENSE-Roboto.txt`) and Font Awesome Free icons (CC BY 4.0).
+Gloock and Hanken Grotesk (SIL Open Font License, see `assets/fonts/`) and Font Awesome Free icons (CC BY 4.0).
