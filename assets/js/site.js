@@ -11,6 +11,10 @@ document.addEventListener('keydown', (event) => {
   toggle.focus();
 });
 
+const labels = document.documentElement.lang.startsWith('en')
+  ? { stop: 'Stop slideshow', resume: 'Resume slideshow' }
+  : { stop: 'Parar apresentação', resume: 'Retomar apresentação' };
+
 // Sliders: avançam sozinhos até o visitante os parar ou usar as setas
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 for (const slider of document.querySelectorAll('[data-slider]')) {
@@ -26,7 +30,7 @@ for (const slider of document.querySelectorAll('[data-slider]')) {
   const play = (on) => {
     clearInterval(timer);
     timer = on ? setInterval(() => go(1), Number(slider.dataset.autoplay)) : 0;
-    pause.setAttribute('aria-label', on ? 'Parar apresentação' : 'Retomar apresentação');
+    pause.setAttribute('aria-label', on ? labels.stop : labels.resume);
     const icon = pause.querySelector('use');
     icon.setAttribute('href', icon.getAttribute('href').replace(/#.*/, on ? '#pause' : '#play'));
   };

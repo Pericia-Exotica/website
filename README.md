@@ -8,10 +8,11 @@ In **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (ro
 
 ## Edit
 
-- **Text:** each page is its own `index.html` (`sobre-mim/`, `servicos/`, and so on). The menu and footer are repeated in all six pages. The clinics appear on the home page and in `onde-me-encontrar/`.
+- **Text:** each page is its own `index.html` (`sobre-mim/`, `servicos/`, and so on). The menu and footer are repeated in every page. The clinics appear on the home page and in `onde-me-encontrar/`.
+- **English version:** the same six pages are in `en/` (`en/about/`, `en/services/`, and so on). Make each text change in both languages. The EN/PT link in the header connects each page to its translation.
 - **Colours and fonts:** the variables at the top of `assets/css/site.css`.
 - **Logo and photos:** `assets/img/`. Keep the file name to replace an image everywhere.
-- **Contact form:** GitHub Pages can't process forms, so the form is in `onde-me-encontrar/index.html` but hidden. The comment above it says how to turn it on with a form service.
+- **Contact form:** GitHub Pages can't process forms, so the form is in `onde-me-encontrar/index.html` and `en/where-to-find-me/index.html` but hidden. The comment above it says how to turn it on with a form service.
 
 ## Preview
 

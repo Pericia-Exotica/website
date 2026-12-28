@@ -63,6 +63,8 @@ button, input, select, textarea { font: inherit; }
 .site-header nav a[aria-current] { background: var(--sky); }
 .social { display: flex; }
 .social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; font-size: 1.25rem; }
+.lang { display: grid; place-items: center; min-width: 44px; height: 44px; border-radius: 22px; font-size: 1rem; font-weight: 700; text-decoration: none; }
+.lang:hover { background: var(--sky); }
 .social a:hover { background: var(--sky); color: var(--brand); }
 .menu-toggle { display: none; }
 
@@ -216,7 +218,7 @@ button, input, select, textarea { font: inherit; }
 .site-footer .social a:hover { color: var(--brand); }
 .site-footer .copyright { grid-column: 1 / -1; margin-top: 32px; font-size: .9375rem; }
 
-@media (max-width: 1099px) {
+@media (max-width: 1199px) {
   :root { --header: 76px; }
   .logo img { width: 170px; }
   .menu-toggle { order: 3; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--brand); color: #fff; font-size: 1.25rem; cursor: pointer; }
@@ -229,6 +231,8 @@ button, input, select, textarea { font: inherit; }
 }
 
 @media (max-width: 767px) {
+  .site-header .social { display: none; }
+  .site-header .lang { margin-left: auto; }
   .hero { height: auto; padding-bottom: 40px; }
   .hero .slide { inset: 0 0 auto; height: 92vw; }
   .hero .slide img { object-position: 72% 30%; }
