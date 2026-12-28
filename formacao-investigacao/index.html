@@ -20,10 +20,6 @@
 
   <header class="site-header">
     <a class="logo" href="../"><img src="../assets/img/logo.webp" width="600" height="197" alt="Carolina Magro Exotic Vet"></a>
-    <div class="social">
-      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
-      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
-    </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#menu"></use></svg></button>
     <nav id="menu" aria-label="Principal">
       <ul>
@@ -34,43 +30,61 @@
         <li><a href="../formacao-investigacao/" aria-current="page">Formação e Investigação</a></li>
       </ul>
     </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
+      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
+    </div>
   </header>
 
   <main id="conteudo">
-    <h1 class="sr-only">Formação e Investigação</h1>
-    <div class="banner"><img src="../assets/img/microscopio.webp" width="1627" height="1080" alt=""></div>
-    <section class="training">
-      <div class="wrap">
-        <div>
-          <h2>Formação</h2>
-          <p class="sub">Cursos, “Workshops” e Palestras para CAMVs e colegas particulares.</p>
-          <p>A formação para CAMVs tem como objetivo a introdução à medicina de animais exóticos, de forma personalizada, concisa e intensiva, para que os colegas consigam prestar os primeiros cuidados a todo o tipo de pacientes.</p>
-          <p>Presencial ou remotamente.</p>
-          <a class="button" href="../onde-me-encontrar/#contacto">Contacte-me</a>
-        </div>
-        <div class="slider photos" data-slider data-autoplay="5000" role="group" aria-label="Fotografias de formações">
-          <div class="slide is-active"><img src="../assets/img/formacao-1.webp" width="750" height="1000" alt="Carolina Magro a apresentar um caso clínico" loading="lazy"></div>
-          <div class="slide"><img src="../assets/img/formacao-2.webp" width="739" height="1600" alt="Carolina Magro numa sessão prática com um animal envolto numa toalha" loading="lazy"></div>
-          <div class="slide"><img src="../assets/img/formacao-3.webp" width="1200" height="1600" alt="Alunos numa demonstração prática" loading="lazy"></div>
-          <button class="prev" type="button" aria-label="Imagem anterior"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#prev"></use></svg></button>
-          <button class="next" type="button" aria-label="Imagem seguinte"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#next"></use></svg></button>
-          <button class="pause" type="button" aria-label="Parar apresentação" hidden><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pause"></use></svg></button>
-        </div>
+    <section class="study-hero">
+      <h1>Formação e Investigação</h1>
+      <img src="../assets/img/microscopio.webp" width="1627" height="1080" alt="" fetchpriority="high">
+    </section>
+
+    <section class="wrap training">
+      <div>
+        <h2>Formação</h2>
+        <p class="lead">Cursos, “Workshops” e Palestras para CAMVs e colegas particulares.</p>
+      </div>
+      <div>
+        <p>A formação para CAMVs tem como objetivo a introdução à medicina de animais exóticos, de forma personalizada, concisa e intensiva, para que os colegas consigam prestar os primeiros cuidados a todo o tipo de pacientes.</p>
+        <p>Presencial ou remotamente.</p>
+        <a class="button" href="../onde-me-encontrar/#contacto">Contacte-me</a>
+      </div>
+      <div class="photos">
+        <img src="../assets/img/formacao-1.webp" width="750" height="1000" alt="Carolina Magro a apresentar um caso clínico" loading="lazy">
+        <img src="../assets/img/formacao-2.webp" width="739" height="1600" alt="Carolina Magro numa sessão prática com um animal envolto numa toalha" loading="lazy">
+        <img src="../assets/img/formacao-3.webp" width="1200" height="1600" alt="Alunos numa demonstração prática" loading="lazy">
       </div>
     </section>
 
-    <section class="wrap research">
-      <h2>Investigação</h2>
-      <div class="text">
-        <p>“Para os que buscam um serviço de excelência, a medicina baseada na evidência é a única forma de trabalhar. Criar e partilhar essa evidência depende de nós.”</p>
-        <p>A investigação na área da medicina de animais exóticos ainda se encontra com algum atraso face à contraparte dos restantes animais de companhia. Assim torna-se muito importante a contribuição constante de todos os veterinários de animais exóticos para a área académica e a partilha de informação através de publicações científicas e comunicações em congressos oficiais.</p>
-        <p>Informação não partilhada é informação perdida.</p>
+    <section class="research">
+      <div class="wrap">
+        <h2>Investigação</h2>
+        <p class="statement">“Para os que buscam um serviço de excelência, a medicina baseada na evidência é a única forma de trabalhar. Criar e partilhar essa evidência depende de nós.”</p>
+        <div class="text">
+          <p>A investigação na área da medicina de animais exóticos ainda se encontra com algum atraso face à contraparte dos restantes animais de companhia. Assim torna-se muito importante a contribuição constante de todos os veterinários de animais exóticos para a área académica e a partilha de informação através de publicações científicas e comunicações em congressos oficiais.</p>
+          <p>Informação não partilhada é informação perdida.</p>
+        </div>
+        <ul class="papers">
+          <li>
+            <img src="../assets/img/tese.webp" width="1086" height="1536" alt="" loading="lazy">
+            <h3><a href="https://www.repository.utl.pt/handle/10400.5/13181"><cite lang="pt">Protocolos de atuação em intoxicações de cães e gatos por zootoxinas da fauna venenosa portuguesa</cite></a></h3>
+            <p>Tese de mestrado, 2017</p>
+          </li>
+          <li>
+            <img src="../assets/img/poster-icare-2019.webp" width="793" height="1123" alt="" loading="lazy">
+            <h3><cite lang="en">New miticide protocol in Agama agama lizards</cite></h3>
+            <p>Poster ICARE, 2019</p>
+          </li>
+          <li>
+            <img src="../assets/img/artigo-2020.webp" width="1067" height="1536" alt="" loading="lazy">
+            <h3><a href="https://pubmed.ncbi.nlm.nih.gov/33379183/"><cite lang="en">A Potential Atypical Case of Rabbit Haemorrhagic Disease in a Dwarf Rabbit</cite></a></h3>
+            <p>Artigo na revista Animals, 2020</p>
+          </li>
+        </ul>
       </div>
-      <ul class="papers">
-        <li><a href="https://www.repository.utl.pt/handle/10400.5/13181"><img src="../assets/img/tese.webp" width="1086" height="1536" alt="Tese de mestrado: Protocolos de atuação em intoxicações de cães e gatos por zootoxinas da fauna venenosa portuguesa, 2017" loading="lazy"></a></li>
-        <li><img src="../assets/img/poster-icare-2019.webp" width="793" height="1123" alt="Poster ICARE 2019: New miticide protocol in Agama agama lizards" loading="lazy"></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33379183/"><img src="../assets/img/artigo-2020.webp" width="1067" height="1536" alt="Artigo: A Potential Atypical Case of Rabbit Haemorrhagic Disease in a Dwarf Rabbit, 2020" loading="lazy"></a></li>
-      </ul>
     </section>
   </main>
 

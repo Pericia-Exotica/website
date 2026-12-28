@@ -20,10 +20,6 @@
 
   <header class="site-header">
     <a class="logo" href="../"><img src="../assets/img/logo.webp" width="600" height="197" alt="Carolina Magro Exotic Vet"></a>
-    <div class="social">
-      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
-      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
-    </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#menu"></use></svg></button>
     <nav id="menu" aria-label="Principal">
       <ul>
@@ -34,49 +30,68 @@
         <li><a href="../formacao-investigacao/">Formação e Investigação</a></li>
       </ul>
     </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
+      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
+    </div>
   </header>
 
   <main id="conteudo">
-    <section class="split quote">
-      <img src="../assets/img/carolina-furao.webp" width="768" height="1024" alt="Carolina Magro com um furão">
-      <blockquote>
-        <p>“Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados a qualquer tipo de paciente.”</p>
-        <footer translate="no">Carolina Magro Exotic Vet</footer>
-      </blockquote>
+    <section class="services-hero">
+      <div>
+        <h1>Serviços</h1>
+        <p class="lead">Ajudar a garantir o melhor serviço e cuidados especializados.</p>
+        <ul class="jump">
+          <li><a href="#consultoria">Consultoria</a></li>
+          <li><a href="#cirurgia-anestesia">Cirurgia e Anestesia</a></li>
+          <li><a href="#analises">Análises</a></li>
+          <li><a href="#imagem">Serviços de Imagem</a></li>
+        </ul>
+      </div>
+      <img src="../assets/img/carolina-furao.webp" width="768" height="1024" alt="Carolina Magro com um furão" fetchpriority="high">
     </section>
 
-    <div class="page-title">
-      <h1>Serviços</h1>
-      <p>Ajudar a garantir o melhor serviço e cuidados especializados.</p>
+    <div class="wrap services">
+      <section class="service" id="consultoria">
+        <img src="../assets/img/consultoria.webp" width="1200" height="900" alt="Médica veterinária com um furão ao colo" loading="lazy">
+        <div>
+          <h2>Consultoria</h2>
+          <p>Aconselhamento e discussão de casos com colegas.</p>
+          <p>Garanta que está a oferecer o melhor diagnóstico e tratamento aos seus pacientes, sem perder tempo.</p>
+        </div>
+      </section>
+
+      <section class="service" id="cirurgia-anestesia">
+        <img src="../assets/img/cirurgia.webp" width="1920" height="1440" alt="Equipa em cirurgia com microscópio" loading="lazy">
+        <div>
+          <h2>Cirurgia e Anestesia</h2>
+          <p>Serviço de cirurgia avançada para todas as espécies de animais exóticos. “Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados cirúrgicos e anestésicos a qualquer tipo de paciente. Minimizando os riscos e aumentando exponencialmente a taxa de sucesso”.</p>
+        </div>
+      </section>
+
+      <section class="service" id="analises">
+        <img src="../assets/img/analises.webp" width="1024" height="768" alt="Recolha de amostra a um réptil" loading="lazy">
+        <div>
+          <h2>Análises</h2>
+          <p>Análises clínicas adaptadas para animais exóticos.</p>
+        </div>
+      </section>
+
+      <section class="service" id="imagem">
+        <img src="../assets/img/imagiologia.webp" width="1200" height="900" alt="Ecografia a um camaleão" loading="lazy">
+        <div>
+          <h2>Serviços de Imagem</h2>
+          <p>Serviço de imagem e imagem avançada Hospitalar (ecografia, endoscopia, TAC).</p>
+        </div>
+      </section>
     </div>
 
-    <section class="split">
-      <img src="../assets/img/consultoria.webp" width="1200" height="900" alt="Médica veterinária com um furão ao colo" loading="lazy">
-      <div>
-        <h2>Consultoria</h2>
-        <p>Aconselhamento e discussão de casos com colegas.</p>
-        <p>Garanta que está a oferecer o melhor diagnóstico e tratamento aos seus pacientes, sem perder tempo.</p>
-      </div>
-    </section>
-    <section class="split">
-      <img src="../assets/img/cirurgia.webp" width="1920" height="1440" alt="Equipa em cirurgia com microscópio" loading="lazy">
-      <div>
-        <h2>Cirurgia e Anestesia</h2>
-        <p>Serviço de cirurgia avançada para todas as espécies de animais exóticos. “Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados cirúrgicos e anestésicos a qualquer tipo de paciente. Minimizando os riscos e aumentando exponencialmente a taxa de sucesso”.</p>
-      </div>
-    </section>
-    <section class="split">
-      <img src="../assets/img/analises.webp" width="1024" height="768" alt="Recolha de amostra a um réptil" loading="lazy">
-      <div>
-        <h2>Análises</h2>
-        <p>Análises clínicas adaptadas para animais exóticos.</p>
-      </div>
-    </section>
-    <section class="split">
-      <img src="../assets/img/imagiologia.webp" width="1200" height="900" alt="Ecografia a um camaleão" loading="lazy">
-      <div>
-        <h2>Serviços de Imagem</h2>
-        <p>Serviço de imagem e imagem avançada Hospitalar (ecografia, endoscopia, TAC).</p>
+    <section class="quote">
+      <div class="wrap">
+        <blockquote>
+          <p>“Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados a qualquer tipo de paciente.”</p>
+          <footer translate="no">Carolina Magro Exotic Vet</footer>
+        </blockquote>
       </div>
     </section>
   </main>

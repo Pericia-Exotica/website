@@ -20,10 +20,6 @@
 
   <header class="site-header">
     <a class="logo" href="../"><img src="../assets/img/logo.webp" width="600" height="197" alt="Carolina Magro Exotic Vet"></a>
-    <div class="social">
-      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
-      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
-    </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#menu"></use></svg></button>
     <nav id="menu" aria-label="Principal">
       <ul>
@@ -34,59 +30,62 @@
         <li><a href="../formacao-investigacao/">Formação e Investigação</a></li>
       </ul>
     </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/carolinarpgmagro/" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#instagram"></use></svg></a>
+      <a href="https://pt.linkedin.com/in/carolina-magro-b472795b" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#linkedin"></use></svg></a>
+    </div>
   </header>
 
   <main id="conteudo">
-    <picture class="map">
-      <source media="(max-width: 767px)" srcset="../assets/img/mapa-telemovel.webp" width="1080" height="1350">
-      <img src="../assets/img/mapa.webp" width="2373" height="927" alt="Mapa da região de Lisboa com a localização de VetOeiras, BlueVet, Zooniverso e Azevet">
-    </picture>
-    <section class="find">
+    <section class="wrap find">
       <h1>Onde me encontrar</h1>
       <p class="lead">Centros de atendimento médico-veterinário parceiros e os seus dados de contacto.</p>
       <h2 class="sr-only">Centros parceiros</h2>
-      <ul class="clinics">
-        <li class="clinic">
-          <img src="../assets/img/vetoeiras.webp" width="400" height="400" alt="" loading="lazy">
-          <h3 translate="no">VETOEIRAS</h3>
-          <p>Hospital Veterinário</p>
-          <ul>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@vetoeiras.pt">geral@vetoeiras.pt</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351214415438">+351 214 415 438</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Estrada de Oeiras, nº18 - 20 2780-114 Oeiras</span></li>
-          </ul>
-        </li>
-        <li class="clinic">
-          <img src="../assets/img/zooniverso.webp" width="400" height="400" alt="" loading="lazy">
-          <h3 translate="no">ZOONIVERSO</h3>
-          <p>Clínica Veterinária</p>
-          <ul>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:zooniversoveterinario@gmail.com">zooniversoveterinario@gmail.com</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351932751167">+351 932 751 167</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Estrada Nacional 5, C.C.E.Leclerc, Loja 24, Montijo</span></li>
-          </ul>
-        </li>
-        <li class="clinic">
-          <img src="../assets/img/azevet.webp" width="400" height="400" alt="" loading="lazy">
-          <h3 translate="no">AZEVET</h3>
-          <p>Clínica Veterinária</p>
-          <ul>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@azevet.pt">geral@azevet.pt</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351212183101">+351 212 183 101</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Rua de Lisboa (EN 10), nº 453, 2925-566 Azeitão</span></li>
-          </ul>
-        </li>
-        <li class="clinic">
-          <img src="../assets/img/bluevet.webp" width="400" height="400" alt="" loading="lazy">
-          <h3 translate="no">BLUEVET</h3>
-          <p>Consultório Veterinário de Almada</p>
-          <ul>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:bluevet23@gmail.com">bluevet23@gmail.com</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351936424645">+351 936 424 645</a></li>
-            <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Rua D. Sancho I nº19 C 2800-713 Cacilhas</span></li>
-          </ul>
-        </li>
-      </ul>
+      <div class="places">
+        <img src="../assets/img/mapa-telemovel.webp" width="1080" height="1350" alt="Mapa da região de Lisboa com a localização de VetOeiras, BlueVet, Zooniverso e Azevet" class="map">
+        <ul class="clinics">
+          <li class="clinic">
+            <img src="../assets/img/vetoeiras.webp" width="400" height="400" alt="" loading="lazy">
+            <h3 translate="no">VETOEIRAS</h3>
+            <p>Hospital Veterinário</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@vetoeiras.pt">geral@vetoeiras.pt</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351214415438">+351 214 415 438</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Estrada de Oeiras, nº18 - 20 2780-114 Oeiras</span></li>
+            </ul>
+          </li>
+          <li class="clinic">
+            <img src="../assets/img/zooniverso.webp" width="400" height="400" alt="" loading="lazy">
+            <h3 translate="no">ZOONIVERSO</h3>
+            <p>Clínica Veterinária</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:zooniversoveterinario@gmail.com">zooniversoveterinario@gmail.com</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351932751167">+351 932 751 167</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Estrada Nacional 5, C.C.E.Leclerc, Loja 24, Montijo</span></li>
+            </ul>
+          </li>
+          <li class="clinic">
+            <img src="../assets/img/azevet.webp" width="400" height="400" alt="" loading="lazy">
+            <h3 translate="no">AZEVET</h3>
+            <p>Clínica Veterinária</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:geral@azevet.pt">geral@azevet.pt</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351212183101">+351 212 183 101</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Rua de Lisboa (EN 10), nº 453, 2925-566 Azeitão</span></li>
+            </ul>
+          </li>
+          <li class="clinic">
+            <img src="../assets/img/bluevet.webp" width="400" height="400" alt="" loading="lazy">
+            <h3 translate="no">BLUEVET</h3>
+            <p>Consultório Veterinário de Almada</p>
+            <ul>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#envelope"></use></svg><a href="mailto:bluevet23@gmail.com">bluevet23@gmail.com</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#phone"></use></svg><a href="tel:+351936424645">+351 936 424 645</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="../assets/img/icons.svg#pin"></use></svg><span>Rua D. Sancho I nº19 C 2800-713 Cacilhas</span></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section class="contact" id="contacto">
