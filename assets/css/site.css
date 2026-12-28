@@ -29,7 +29,7 @@ body { margin: 0; font: 400 1.125rem/1.65 var(--font); color: var(--text); backg
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, ul, ol, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-h1, h2, h3 { color: var(--brand); font-family: var(--font-title); font-weight: 400; text-wrap: balance; hyphens: auto; }
+h1, h2, h3 { color: var(--brand); font-family: var(--font-title); font-weight: 400; text-wrap: balance; hyphens: none; }
 h1, h2, h3, p, li { overflow-wrap: break-word; }
 h1 { font-size: clamp(3.25rem, 8.2vw, 7.75rem); line-height: .98; letter-spacing: -.015em; }
 h2 { font-size: clamp(2.5rem, 5.2vw, 4.75rem); line-height: 1.02; letter-spacing: -.01em; }
@@ -129,7 +129,7 @@ button, input, select, textarea { font: inherit; }
 /* Sobre mim */
 .profile { position: relative; display: grid; grid-template-columns: 56% 44%; min-height: min(780px, 100svh - var(--header)); background: var(--sky); }
 .profile > div { align-self: center; padding: 64px 20vw 64px var(--edge); }
-.profile h1 { hyphens: none; font-size: clamp(3.25rem, 6.6vw, 7rem); }
+.profile h1 { font-size: clamp(3.25rem, 6.6vw, 7rem); }
 .profile .lead { margin-block: 32px 16px; }
 .profile .feathers { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0 0 0 auto; width: 44%; }
 .profile .egg { position: absolute; top: 50%; right: 25%; width: clamp(260px, 31vw, 480px); translate: 0 -50%; }
@@ -246,6 +246,7 @@ button, input, select, textarea { font: inherit; }
   .about .egg { width: 84%; }
   .map { position: static; max-height: none; min-height: 0; }
   .clinic { grid-template-columns: 88px minmax(0, 1fr); gap: 0 20px; }
+  .clinic h3 { font-size: clamp(1.5rem, 7.4vw, 2rem); }
   .clinic > img { grid-row: span 2; }
   .clinic ul { grid-column: 1 / -1; }
 
@@ -269,7 +270,7 @@ button, input, select, textarea { font: inherit; }
 
   .study-hero { min-height: 0; display: block; }
   .study-hero img { position: static; height: 60vw; }
-  .study-hero h1 { padding: 40px var(--edge) 32px; border-radius: 0; }
+  .study-hero h1 { font-size: max(min(3.25rem, 15vw), 8.2vw); padding: 40px var(--edge) 32px; border-radius: 0; }
   .photos { grid-template-columns: 1fr 1fr; height: auto; }
   .photos img { aspect-ratio: 3 / 4; }
   .photos img:last-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
